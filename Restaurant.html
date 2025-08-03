@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurent</title>
+    <link rel="stylesheet" href="Restaurant.css"/>
+</head>
+<body bgcolor="#FFF8F0">
+    <center>
+        <div id="Heading">
+            <img src="/media/images.png" height="100" alt="Restaurent_Icon">
+            <h1>Spice Delight Restaurent</h1>
+        </div>
+        <div id="Hello">
+            <img id="helloImg" src="/media/istockphoto-1133905340-612x612.jpg" height="50" alt="hii_icon">
+            <h2>Welcome!</h2>
+        </div>
+        <pre style="color: #800000;">Welcome to Spice Delight - where taste meets tradition! Enjoy a wide variety of mouth-watering
+            dishes prepared with love and the finest ingredients.
+        </pre>
+    </center>
+    <div class="mainDiv">
+    <div id="Main_Course">
+            <img id="MainCourse" src="/media/istockphoto-1214416414-612x612.jpg" height="100" alt="MainCourseIcon">
+            <h1>Main Course</h1>
+            <h3>1. Butter Paneer Masala :</h3>  
+        <pre>   Soft paneer cubes in rich buttery
+   tomato gravy.
+            <b>Price: 250</b>
+        </pre>     
+        <h3>2. Veg Biryani :</h3>
+        <pre>   Fragrant rice cooked with fresh
+     vegatables and indian spices.
+            <b>Price: 220</b>
+        </pre> 
+    </div>
+    <div id="Dessert">
+        <img id="DessertImg" src="/media/Desserts.jpg" height="100" width="130" alt="DessertIcon">
+        <h1>Dessert</h1>
+        <h3>1. Gulab Jamun :</h3>
+        <pre>    Soft deep-fried milk soaked in sugar
+    syrup.
+            <b>Price: 100</b>
+        </pre>
+        <h3>2. Ice Cream (Vanilla/Chocolate/Strawberry :</h3>
+        <pre>    Creamy and delicious scoops to end your
+    meal.
+                <b>Price: 80 per scoop</b>
+        </pre>
+    </div>
+    <div id="Beverages">
+        <img id="BeveragesImg" height="100" width="150" src="media/images.jpeg" alt="BeveragesIcon">
+        <h1>Beverages</h1>
+        <h3>1. Cold Coffee :</h3>
+        <pre> Chilled coffee topped with cream.
+            <b>Price: 90</b>
+        </pre>
+        <h3>2. Lemon Soda :</h3>
+        <pre> Fresh and fizzy lemon drink.
+            <b>Price: 60</b>
+        </pre>
+        </div>
+    </div>
+    <center>
+    <div class="booking">
+        <h2>Place Your Order</h2>
+
+        <label for="category">Choose Category:</label>
+        <select id="category" onchange="loadItems()">
+            <option value="">-- Select --</option>
+            <option value="main">Main Course</option>
+            <option value="dessert">Dessert</option>
+            <option value="beverages">Beverages</option>
+        </select>
+        <label for="dish">Select Dish:</label>
+        <select id="dish">
+            <option value="">-- Select Dish --</option>
+            <option value="ButterPaneerMasala">Butter Paneer Masala</option>
+            <option value="VegBiryani">Veg Biryani</option>
+            <option value="GulabJamun">Gulab Jamun</option>
+            <option value="IceCream">IceCream</option>
+            <option value="ColdCoffee">Cold Coffee</option>
+            <option value="LemonSoda">LemonSoda</option>
+        </select>
+        <br>
+        <br>
+        <label for="address">Enter Delivery Address:</label>
+        <br>
+        <textarea id="addr" rows="3" placeholder="Your full address"></textarea>
+        <br>
+        <button onclick="placeOrder()">Order Now</button>
+        <br>
+        <div class="result" id="result"></div>
+    </div>
+    <div class="SecondMainDiv">
+    <div id="contact">
+        <img id="ContactImg" height="50" src="/media/fc27fb81e77cc56ba4ed981d7801ceb9.jpg" alt="ContactIcon">        
+        <h3>Contact Us</h3>
+    </div>
+    <div id="address">
+        <pre><b>Restaurent Name: </b>Spice Delight Restaurent
+ Address: 123, MG Road, Near City Mall,
+    Ahmedabad, Gujrat - 380001
+  <b>Phone: +91 9876543210</b>
+ <b>Email: </b><a href="mailto:specedelight@gmail.com">specedelight@gmail.com</a>
+ <b>Opening Hours: </b>Mon-Sun: 11:00 AM - 11:00 PM
+ <b>Instagram: </b><a href="https://www.instagram.com/spicedelight" target="_blank">@specedelight</a>
+ <b>Facbook: </b><a href="https://www.facebook.com/spicedelight" target="_blank">facebook.com/specedelight</a></pre>
+    </div>
+    </div>
+    </center>
+    <script src="Restaurant.js"></script>
+    </body>
+</html>

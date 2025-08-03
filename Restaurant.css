@@ -1,0 +1,66 @@
+ #Heading{
+            display: flex;
+            text-align: center;
+            align-items: center;
+            margin: auto;
+            justify-content:center;
+            background-color:#800000;
+            color: darkgray;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+         #Hello{
+            background-color: burlywood;
+            display: flex;
+            justify-content: center;
+            border-radius: 50%;
+        }
+        #helloImg{
+            border-radius: 50%;
+        }
+        .mainDiv{
+            display: flex;
+        }
+        #Main_Course{
+            border-radius: 20%;
+            background-color:#FFE0CC;
+            height: 400px;
+            width: 300px;
+            margin-left: 10px;
+            margin-right: 80px;
+            font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+        #MainCourse{
+            border-radius: 50%;
+        }
+        #DessertImg{
+            border-radius: 50%;
+        }
+        #Dessert{border-radius: 20%;
+            
+            background-color: #F8D1D1;
+            margin-right: 90px;
+            height: 400px;
+            width: 420px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+        #BeveragesImg{
+            border-radius: 50%;
+        }
+        #Beverages{
+            border-radius: 20%;
+            background-color:#D9EAF7;
+            height: 400px;
+            width: 320px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+        #ContactImg
+        {
+            border-radius: 50%;
+        }
+        #contact{
+            justify-content: center;
+            display: flex;
+        }
+        .SecondMainDiv{
+            background-color:#E0F7FA;
+        }

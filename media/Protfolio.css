@@ -1,0 +1,63 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-image: url(/media/360_F_601171827_GwbDHEuhisbGFXRfIpXFhtf7wAvsbLut.jpg);
+    background-size: cover;
+    color: gray;
+    display: flex;
+    padding: 40;
+}
+#LeftDiv{
+    
+}
+#RightDiv{
+    text-align: right;
+    width: 70%;
+    border-radius: 10px;
+}
+
+
+#StudyPage{
+    background-image: url(/media/images\ \(2\).jpeg);
+    background-size: cover;
+    margin: 100px;
+    color: black;
+    justify-content:center ;
+}
+#StudyDiv{
+    border-radius: 30%;
+    height: 400px;
+    width: 500px;
+    background-color: aliceblue;
+    text-align: center;
+}
+#S_to_H{
+    background-color: darkgray;
+}
+
+
+#SkillsPage{
+    background-image: url(/media/SkillsImage.jpeg);
+}
+
+#SkillsDiv{
+   margin-top: 10%;
+   margin-left: 30%;
+}
+
+
+#ProjectProtfolioPage{
+    background-image: url(/media/Projects.jpeg);
+    color: black;
+}
+
+#ProjectProtfolioDiv{
+    background-color: white;
+    margin-left: 200%;
+    margin-top: 130%;
+    height: 150px;
+    width: 300%;
+    border-radius: 30%;
+    background-image: url(/media/ProjectProtfolioDiv.jpeg);
+    background-size: cover;
+}
